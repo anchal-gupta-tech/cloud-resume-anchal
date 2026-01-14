@@ -3,7 +3,7 @@
 This is my cloud resume project built using AWS services.
 
 ## Live Demo
-https://d2mflfoc4qfgrd.cloudfront.net
+https://d2mflfoc4qfqrd.cloudfront.net/
 
 ## Tech Stack
 - AWS S3 – Static website hosting
